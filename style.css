@@ -1,0 +1,260 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/*header*/
+
+header {
+    display: flex;
+    background-color: white;
+    justify-content: space-between;
+    height: 15vh;
+    position: sticky;
+    top: 0;
+    align-items: center;
+    padding: 0px 10px;
+    z-index: 10;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.icon {
+    font-size: 30px;
+    display: none;
+}
+
+
+/* herosection */
+
+#herosection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-image: url(pics/bkg.jpeg);
+}
+
+#herosection h1 {
+    font-size: 5vw;
+}
+
+#herosection p {
+    font-size: 3vw;
+}
+
+#herosection button {
+    padding: 15px 40px;
+    font-size: 20px;
+    color: rgb(224, 219, 219);
+    border: 2px solid rgba(24, 148, 197, 0.678);
+    cursor: pointer;
+    background: transparent;
+    border-radius: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 800;
+}
+
+#ABOUT h1,
+#What h1,
+#Contact h1 {
+    text-align: center;
+    padding: 15px 0px;
+}
+
+.aboutus {
+    display: flex;
+    gap: 50px;
+    padding: 20px 40px;
+}
+
+.Aboutus p {
+    font-size: 20px;
+    text-align: justify;
+}
+
+.aboutus article {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.aboutus button {
+    width: 15%;
+    background: transparent;
+    border-color: rgba(52, 122, 179, 0.76);
+    padding: 5px;
+    border: 0;
+    border-radius: 10px;
+}
+
+#What {
+    background: linear-gradient(to left, aliceblue, skyblue);
+    height: 100vh;
+}
+
+#What figure {
+    border: 1px solid black;
+    height: 70vh;
+    width: 30%;
+}
+
+.Course {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.Course p,
+.Course b {
+    padding: 15px 10px;
+    text-align: justify;
+}
+
+
+/* contact */
+
+#Contact {
+    height: 100vh;
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.information div {
+    height: 70vh;
+    width: 30%;
+    border: 1px solid black;
+}
+
+.information {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info2 {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form {
+    padding: 10px;
+}
+
+.form button {
+    border: none;
+    background: linear-gradient(to left, blue, grey);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.info2 p i {
+    color: red;
+}
+
+#testimonies {
+    background: linear-gradient(to left, black, rgba(56, 56, 220, 0.518), black);
+}
+
+#testimonies figure {
+    border: 1px solid black;
+    width: 40%;
+}
+
+.people {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.people p {
+    padding: 15px;
+    text-align: justify;
+    color: whitesmoke;
+}
+
+.people img {
+    height: 300px;
+}
+
+
+/* media query */
+
+@media only screen and (max-width: 700px) {
+    nav a {
+        display: none;
+    }
+    .icon {
+        display: block;
+    }
+    /* who we are */
+    .Aboutus {
+        display: flex;
+        flex-direction: column;
+    }
+    #About img {
+        width: 100%;
+    }
+    #About button {
+        width: 25vw
+    }
+    /* what we are */
+    .Course {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #What {
+        height: 250vh;
+    }
+    #What figure {
+        width: 70%
+    }
+    #contact {
+        height: 200vh;
+    }
+    .information {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .information div {
+        width: 80%;
+    }
+    .people {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
